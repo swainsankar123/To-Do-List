@@ -83,11 +83,11 @@ const addTodo = () => {
 };
 
 addTodoButton.addEventListener('click', addTodo);
-todoInput.addEventListener('keypress', (event) => {
-    if (event.key === 'Enter') {
-        addTodo();
-    }
-});
+// todoInput.addEventListener('keypress', (event) => {
+//     if (event.key === 'Enter') {
+//         addTodo();
+//     }
+// });
 
 // initial render
 render();
